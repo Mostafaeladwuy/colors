@@ -1,0 +1,37 @@
+body {
+    height: 20000px;
+}
+
+#btn {
+    background-color: blueviolet;
+    cursor: pointer;
+    border: none;
+    height: 20px;
+    width: 20px;
+    position: fixed;
+    right: 15px;
+    bottom: 15px;
+    border-radius: 50%;
+    display: none;
+}
+div {
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+}
+
+#red {
+    background-color: red;
+}
+#aqua {
+    background-color: aqua;
+}
+#blueviolet {
+    background-color: blueviolet;
+}
+#violet {
+    background-color: violet;
+}
+#chartreuse {
+    background-color: chartreuse;
+}
